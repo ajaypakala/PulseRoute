@@ -1,0 +1,25 @@
+
+# Data analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+plotly
+
+# Machine learning
+scikit-learn
+joblib
+
+# Database connectivity
+mysql-connector-python
+
+# Streamlit application
+streamlit
+
+# Jupyter notebooks
+jupyter
+ipykernel
+
+# Excel file support
+openpyxl
