@@ -30,7 +30,7 @@ def get_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Prabhas@12",
+        password="YOUR SQL PASSWORD",
         database="pulseroute_db"
     )
 
